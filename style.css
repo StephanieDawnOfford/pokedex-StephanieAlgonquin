@@ -1,0 +1,189 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  background-color: #333;
+  color: white;
+  padding: 10px 20px;
+  width: 100%;
+  text-align: center;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  padding: 20px;
+}
+
+footer {
+  padding: 10px 20px;
+  text-align: center;
+  width: 100%;
+}
+
+button {
+  background-color: #45d3d3;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #34a6a6;
+}
+
+.property {
+  position: relative;
+  width: 180px;
+  margin: 10px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  overflow: hidden;
+  transition: transform 0.3s ease-in-out;
+}
+
+.property:hover {
+  transform: scale(1.05);
+}
+
+.property-image img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.property-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.property-type {
+  color: #333;
+  font-size: 0.9rem;
+  margin: 5px 0;
+}
+
+.caught {
+  position: relative;
+}
+
+.caught .caught-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 0, 0, 0.3); /* 30% red overlay */
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.deed {
+  padding: 20px;
+  text-align: center;
+}
+
+.deed-image img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.deed-title {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.deed-rent,
+.deed-improvement {
+  font-size: 1.2rem;
+  margin: 10px 0;
+}
+
+.deed-improved-rents p {
+  font-size: 1rem;
+  margin: 5px 0;
+}
+
+#caught-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  padding: 20px;
+}
+
+.caught-property {
+  width: 180px;
+  margin: 10px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.caught-property .property-image img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.caught-property .release-button {
+  background-color: #ea5353;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  font-size: 14px;
+  cursor: pointer;
+  margin: 10px 0;
+  transition: background-color 0.3s;
+}
+
+.caught-property .release-button:hover {
+  background-color: #d04e4e;
+}
+
+dialog {
+  width: 90%;
+  max-width: 500px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+#view-caught {
+  background-color: #f8f8f8;
+  padding: 10px 20px;
+  margin-top: 20px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#view-caught:hover {
+  background-color: #e0e0e0;
+}
